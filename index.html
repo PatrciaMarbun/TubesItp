@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruang Creative Design</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo-group">
+                <a href="#"><img src="img/logoitp.png" alt="Logo 1"></a>
+                <a href="#"><img src="img/2logo.png" alt="Logo 2"></a>
+            </div>
+
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Templates</a></li>
+                    <li><a href="#">Promo</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <div class="cart-wrapper">
+                        <i class="fa-solid fa-cart-shopping cart-icon"></i>
+                        <span class="cart-plus">+</span>
+                    </div>
+                    <a href="#" class="login-icon"><i class="fas fa-user-circle"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <h1 class="hero-title">
+                    KAMI DESAIN, ANDA BERSINAR <br>
+                    Solusi Visual, Untuk Masa Depan Anda
+                </h1>
+                <p class="hero-description">
+                    Dengan kreativitas dan profesionalitas, kami membantu Anda tampil menonjol.
+                    Setiap desain dibuat untuk memberikan kesan terbaik dan mendukung kebutuhan digital maupun cetak.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">Mulai Proyek</a>
+                    <a href="#" class="btn btn-secondary">Lihat Karya Kami</a>
+                </div>
+            </div>
+
+            <div class="hero-image-placeholder reveal">
+                <img src="img/foto.png" alt="Hero Image" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <div class="container about-container">
+
+            <div class="about-left reveal">
+                <h2 class="about-title">Tentang Kami</h2>
+                <p class="about-text">
+                    Ruang Creative Design adalah <em>Design Service Platform</em> yang menyediakan layanan desain
+                    untuk berbagai kebutuhan acara, organisasi, dan keperluan personal.
+                </p>
+                <p class="about-text">
+                    Banyak pelajar, mahasiswa, hingga komunitas membutuhkan desain banner, sertifikat,
+                    pamflet acara hingga merchandise. Kami hadir agar semua orang bisa mendapatkan
+                    desain profesional dengan cepat dan mudah.
+                </p>
+                <p class="about-text">
+                    Dengan pengerjaan cepat dan hasil siap pakai untuk cetak maupun digital,
+                    kami mendukung setiap kebutuhan kreatif Anda.
+                </p>
+            </div>
+
+            <div class="about-right reveal">
+                <div class="member-card">
+                    <span>M</span>
+                    <p class="name">Muhammad Daniel</p>
+                    <p class="role">Project Manager</p>
+                </div>
+                <div class="member-card">
+                    <span>J</span>
+                    <p class="name">Jelly Ulita</p>
+                    <p class="role">Content Planner</p>
+                </div>
+                <div class="member-card">
+                    <span>D</span>
+                    <p class="name">Damai Hutauruk</p>
+                    <p class="role">Product Designer</p>
+                </div>
+                <div class="member-card">
+                    <span>P</span>
+                    <p class="name">Patricia</p>
+                    <p class="role">Admin Sosial Media</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        const reveals = document.querySelectorAll(".reveal");
+        function revealCheck() {
+            reveals.forEach(r => {
+                const windowHeight = window.innerHeight;
+                const elementTop = r.getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) r.classList.add("active");
+            });
+        }
+        window.addEventListener("scroll", revealCheck);
+        revealCheck();
+    </script>
+
+</body>
+</html>
